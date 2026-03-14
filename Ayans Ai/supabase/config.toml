@@ -1,0 +1,4 @@
+project_id = "ivwhvrfpbpmsuknatcwb"
+
+[functions.generate-viral-content]
+verify_jwt = false
